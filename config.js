@@ -1,0 +1,4 @@
+window.CFG={
+  SUPABASE_URL:"https://rvkrndopcsmgbvzpcvfl.supabase.co",
+  SUPABASE_ANON_KEY:"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ2a3JuZG9wY3NtZ2J2enBjdmZsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYyMTM2ODYsImV4cCI6MjExMTc4OTY4Nn0.oXXkaFFPOITbhZwJsiS2BHlGpgctqe8w2gaakC-6f14"
+};
